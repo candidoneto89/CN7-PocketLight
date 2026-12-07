@@ -1,4 +1,4 @@
-![CN7 PocketLight](3D/renders/cover.png)
+![CN7 PocketLight](3D/cover.png)
 
 # CN7 PocketLight
 

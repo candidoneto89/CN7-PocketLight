@@ -1,3 +1,5 @@
+![CN7 PocketLight](3D/renders/cover.png)
+
 # CN7 PocketLight
 
 A portable RGBW LED light for photography, with built-in LiPo battery support and Bluetooth LE control through my personal Android app, **CN7 Hub**.
